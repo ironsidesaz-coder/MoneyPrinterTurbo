@@ -42,7 +42,7 @@ dependencies = [
     "socksio==1.0.0",
     "pydub==0.25.1",
     "audioop-lts==0.2.2; python_version >= '3.13'",
-    "litellm==1.88.6",
+    "litellm==1.106.12",
     "google-genai==2.11.0",
 ]
 
